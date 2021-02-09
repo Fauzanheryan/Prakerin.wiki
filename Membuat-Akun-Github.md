@@ -7,7 +7,7 @@
 
 ![](https://github.com/Fauzanheryan/Prakerin/blob/main/Screenshot_0a.jpg)
 
-3. Isi data-data yang diperlukan dan lakukan verifikasi, jika sudak klik _create account_. 
+3. Isi data-data yang diperlukan (username,email dan password) dan lakukan verifikasi dengan memilih gambar yang benar, jika sudak klik _create account_. 
 
 ![](https://github.com/Fauzanheryan/Prakerin/blob/main/Screenshot_1.jpg)
 ![](https://github.com/Fauzanheryan/Prakerin/blob/main/Screenshot_2.jpg)
