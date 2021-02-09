@@ -9,7 +9,7 @@
 
 3. Isi data-data yang diperlukan dan lakukan verifikasi, jika sudak klik _create account_. 
 
-
+![](https://github.com/Fauzanheryan/Prakerin/blob/main/Screenshot_1.jpg)
 ![](https://github.com/Fauzanheryan/Prakerin/blob/main/Screenshot_2.jpg)
 
 4. Selanjutnya isi pilihan-pilihan berikut yang sesuai dengan kalian masing-masing, jika sudak klik _complete setup_.
