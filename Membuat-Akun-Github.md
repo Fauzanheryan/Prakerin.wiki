@@ -5,7 +5,7 @@
 
 2. Pilih menu _Sign Up_ untuk membuat akun github baru.
 
-
+![](https://github.com/Fauzanheryan/Prakerin/blob/main/Screenshot_0a.jpg)
 
 3. Isi data-data yang diperlukan dan lakukan verifikasi, jika sudak klik _create account_. 
 
@@ -18,7 +18,7 @@
 ![](https://github.com/Fauzanheryan/Prakerin/blob/main/Screenshot_4.jpg)
 ![](https://github.com/Fauzanheryan/Prakerin/blob/main/Screenshot_4a.jpg)
 
-5. Kemudian akan ada E-mail verifikasi untuk E-mail yang kalian daftarkan ke Github. Buka paesan G-mail nya kemudian klik tombol verifikasi yang tertera.
+5. Kemudian akan ada E-mail verifikasi untuk E-mail yang kalian daftarkan ke Github. Buka G-mail dan buka pesannya kemudian klik tombol verifikasi yang tertera.
 
 ![](https://github.com/Fauzanheryan/Prakerin/blob/main/Screenshot_5.jpg)
 
